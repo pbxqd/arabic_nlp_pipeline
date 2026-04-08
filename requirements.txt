@@ -1,0 +1,14 @@
+# ─── Required ───────────────────────────────────────────────────
+stanza>=1.7.0
+camel-tools>=1.5.0
+
+# ─── Optional (recommended) ──────────────────────────────────────
+# spacy>=3.7          # rule-based matchers
+# heideltime          # temporal extraction (HeidelTime)
+# transformers>=4.40  # Arabic transformer models (AraBERT, CAMeLBERT)
+# torch>=2.0          # for transformers
+
+# ─── Dev ─────────────────────────────────────────────────────────
+# pytest
+# black
+# mypy
